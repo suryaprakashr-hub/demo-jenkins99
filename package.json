@@ -1,5 +1,11 @@
-"scripts": {
-  "build": "echo Build Successful",
-  "test": "echo Test Successful",
-  "start": "node app.js"
+{
+  "name": "node-app",
+  "version": "1.0.0",
+  "description": "Jenkins Demo",
+  "main": "app.js",
+  "scripts": {
+    "build": "echo Build Successful",
+    "test": "echo Test Successful",
+    "start": "node app.js"
+  }
 }
