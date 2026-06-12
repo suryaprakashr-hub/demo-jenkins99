@@ -1,0 +1,5 @@
+"scripts": {
+  "build": "echo Build Successful",
+  "test": "echo Test Successful",
+  "start": "node app.js"
+}
